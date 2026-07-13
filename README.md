@@ -33,9 +33,9 @@ More detection samples are available in [`docs/detection-examples`](docs/detecti
 
 The mobile application interface was designed and prototyped using Figma, with a focus on a clear Arabic-first parking experience.
 
-[View the interactive Figma design]((https://www.figma.com/design/xCLsx5VPu8a0e27iclzuts/%D9%85%D9%88%D9%82%D9%81%D9%8A?node-id=0-1\&t=NjddtW1R0lLjZsW5-1))
+[View the interactive Figma design](https://www.figma.com/design/xCLsx5VPu8a0e27iclzuts/%D9%85%D9%88%D9%82%D9%81%D9%8A?node-id=0-1\&t=NjddtW1R0lLjZsW5-1)
 
-> `https://www.figma.com/design/xCLsx5VPu8a0e27iclzuts/%D9%85%D9%88%D9%82%D9%81%D9%8A?node-id=0-1\&t=NjddtW1R0lLjZsW5-1` the public view link from Figma.
+> the public view link from Figma.
 
 ## Project Structure
 
