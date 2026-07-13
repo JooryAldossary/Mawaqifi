@@ -38,7 +38,7 @@ The mobile application interface was designed and prototyped using Figma, with a
 ## Project Structure
 
 ```text
-Mawaqifi-GitHub/
+Mawaqifi/
 ├── mobile_app/                 # Flutter mobile application
 ├── ai_model/
 │   ├── input_images/           # Place images to be processed here
