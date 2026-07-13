@@ -1,0 +1,35 @@
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Secrets and local configuration
+.env
+.env.*
+env.json
+**/local.properties
+**/flutter_export_environment.sh
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+pubspec.lock
+ios/Pods/
+ios/Podfile.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+**/.venv*/
+venv/
+
+# Model-generated outputs
+runs/
+**/runs/
