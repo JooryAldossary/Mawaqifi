@@ -162,6 +162,16 @@ Running the command again reuses the same output folder. Existing files with mat
 - Virtual environments such as `.venv311` and generated prediction folders should not be committed to GitHub.
 - The mobile interface and model are provided as the two main components of the hackathon prototype. Production deployment would require connecting the inference service to live parking cameras and the application backend.
 
+## Contributors
+
+Developed collaboratively as part of a hackathon project.
+
+- Joory Ali Aldossary
+- Kholod Alattas
+- Ruaa Alghamdi
+- Ameera Alrashdi
+- Najah Alajaji
+
 ## Acknowledgments
 
 - [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5)
