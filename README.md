@@ -166,7 +166,7 @@ Running the command again reuses the same output folder. Existing files with mat
 
 Developed collaboratively as part of a hackathon project.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Kholod Alattas
 - Ruaa Alghamdi
 - Ameera Alrashdi
